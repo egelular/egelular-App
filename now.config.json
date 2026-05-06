@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_financial_kp",
+  "scopeId": "483c192b3be88f54ddfa3347f4e45a7f",
+  "name": "Financial KPI Dashboard",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}

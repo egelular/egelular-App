@@ -1,0 +1,58 @@
+.bar-chart {
+  display: flex;
+  height: 240px;
+  gap: 8px;
+}
+
+.bar-chart__y-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 24px;
+  min-width: 50px;
+}
+
+.bar-chart__y-axis span {
+  font-size: 12px;
+  color: #666;
+}
+
+.bar-chart__content {
+  display: flex;
+  flex: 1;
+  align-items: flex-end;
+  justify-content: space-around;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 24px;
+}
+
+.bar-chart__group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.bar-chart__bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 200px;
+}
+
+.bar {
+  width: 20px;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s ease;
+}
+
+.bar--revenue { background: #3b82f6; }
+.bar--expenses { background: #ef4444; }
+.bar--profit { background: #10b981; }
+
+.bar-chart__label {
+  font-size: 12px;
+  color: #666;
+}

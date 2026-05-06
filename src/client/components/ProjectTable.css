@@ -1,0 +1,69 @@
+.project-table {
+  width: 100%;
+}
+
+.project-table__header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1fr;
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  font-weight: 700;
+  font-size: 16px;
+  color: #0a0a0a;
+  line-height: 24px;
+}
+
+.project-table__row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1fr;
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  align-items: center;
+}
+
+.project-table__row:last-child {
+  border-bottom: none;
+}
+
+.project-table__cell--name {
+  font-weight: 500;
+  font-size: 16px;
+  color: #0a0a0a;
+}
+
+.project-table__cell--num {
+  text-align: right;
+  font-size: 16px;
+  color: #0a0a0a;
+}
+
+.project-table__cell--status {
+  text-align: center;
+}
+
+.project-table__margin--green {
+  color: #00a63e;
+}
+
+.project-table__margin--amber {
+  color: #d08700;
+}
+
+.project-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.project-badge--secondary {
+  background: #eceef2;
+  color: #030213;
+}
+
+.project-badge--primary {
+  background: #030213;
+  color: #fff;
+}

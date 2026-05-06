@@ -1,0 +1,102 @@
+.dashboard {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.dashboard__header {
+  margin-bottom: 32px;
+}
+
+.dashboard__title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0a0a0a;
+  margin: 0 0 8px 0;
+  line-height: 36px;
+}
+
+.dashboard__subtitle {
+  font-size: 16px;
+  color: #717182;
+  margin: 0;
+  line-height: 24px;
+}
+
+.dashboard__charts {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.chart-card {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.chart-card--wide {
+  flex: 2;
+}
+
+.chart-card--narrow {
+  flex: 1;
+}
+
+.chart-card--full {
+  width: 100%;
+}
+
+.chart-card__header {
+  padding: 22px 24px 0;
+}
+
+.chart-card__title {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0a0a0a;
+  line-height: 16px;
+}
+
+.chart-card__subtitle {
+  display: block;
+  font-size: 16px;
+  font-weight: 400;
+  color: #717182;
+  margin-top: 6px;
+  line-height: 24px;
+}
+
+.chart-card__body {
+  padding: 24px;
+}
+
+.chart-legend {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
+
+.legend-dot--revenue { background: #3b82f6; }
+.legend-dot--expenses { background: #ef4444; }
+.legend-dot--profit { background: #10b981; }
+.legend-dot--budget { background: #94a3b8; }
+.legend-dot--spent { background: #3b82f6; }
